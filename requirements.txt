@@ -1,0 +1,4 @@
+pypdf
+google-cloud-texttospeech
+python-dotenv
+pyttsx3
